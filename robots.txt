@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://gtiarr.github.io/gtiarr/sitemap.txt
